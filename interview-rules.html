@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Preperation Quiz Rules</title>
+    <link rel="stylesheet" href="rules.css">
+</head>
+<body onload="initializeButtons()">
+     <header>
+        <h1>Quiz Zone</h1>
+        <p>Test your knowledge, discover your strengths, and learn as you go!</p>
+    </header>
+     <div class="rules-container" id="rulesScreen" >
+            <h2 id="rulesTitle">Interview Preparation - Rules</h2>            
+            <ul class="rules-list" id="rulesList">
+            <li>Read each question carefully and think about how you would answer in a real interview.</li>
+            <li>Consider both the content and structure of your response.</li>
+            <li>This is a self-assessment quiz to help you practice.</li>
+            <li>After answering, you'll see sample strong responses for comparison.</li> 
+            <li>Take time to reflect on how you could improve your answers.</li>
+            </ul>         
+            <div class="button-group">
+                <button class="btn btn-secondary" onclick="goBack()">Cancel</button>
+                <button class="btn" onclick="startQuiz()">Start Quiz</button>
+            </div>
+        </div>
+         <script src="script.js"></script>
+</body>
+</html>
